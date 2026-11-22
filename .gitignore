@@ -1,0 +1,8 @@
+# build artefacts — this repo ships source, not binaries
+*.o
+*.pyc
+__pycache__/
+scripts/match44
+scripts/target_family
+scripts/mss_d0
+.DS_Store

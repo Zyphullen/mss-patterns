@@ -1,0 +1,6 @@
+name = "msspatterns"
+version = "0.1.0"
+defaultTargets = ["MssPatterns"]
+
+[[lean_lib]]
+name = "MssPatterns"
