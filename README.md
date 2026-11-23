@@ -4,8 +4,9 @@ A 3×3 *magic square of squares* would have nine distinct perfect squares
 arranged so that every row, every column and both main diagonals add to
 the same number.  Nobody has found one, and nobody has proved that none
 exist.  This atlas collects the near-miss *patterns* that *have* been
-found — Full House, Double Quads, four-pairs, Twin Trios, Hollow Frame, Match 7, the secret
-equal-and-opposite Match 6, and the rows-and-columns = 3E² family —
+found — four-pairs (2+2+2+2), Twin Trios (3+3+2), Double Quads (4+4),
+Hollow Frame (5+3), the secret equal-and-opposite Match 6 (6+1+1),
+Full House (6+2), Match 7 (7+1), and the rows-and-columns = 3E² family —
 together with the identities that any such square must obey, and the
 centres that can already be ruled out.
 
@@ -31,14 +32,14 @@ would have S = 3E² and total T = 9E² = (3E)².  See
 
 | Pattern | What it is | Notes |
 |---------|------------|--------|
-| [Full House](patterns/full-house.md) | Six lines share one sum, the other two share a second sum (both diagonals in the six) | 54 primitive examples of any total in the catalogue used here; 3 of them have a square six-line sum.  Includes Zyphullen's formula grid F. |
-| [Secret offset Match 6](patterns/secret-offset-match6.md) | Six lines (three rows, mid-column, both diagonals) equal S = 3e; the two side columns are S ± d.  The centre need not be a square. | Smallest 8-square primitive at LMS 472,323.  No 9-square (square centre) example is known. |
-| [Double Quads](patterns/double-quads.md) | The eight lines split into two groups of four, each group equal, the two group-sums different | Name by Zyphullen.  Of 9 split types, 6 are blocked by algebra and 3 are possible; only type A06 has square examples so far. |
-| [Twin Trios (3+3+2)](patterns/twin-trios.md) | The eight lines split into groups of 3, 3 and 2, three different sums | Name by Zyphullen.  19 of 46 types possible.  Smallest at 714. |
-| [Hollow Frame (5+3)](patterns/hollow-frame.md) | Five lines (2 rows, 2 columns, 1 diagonal) share one sum, the other three share another | Name by Zyphullen.  4 of 13 types possible.  Smallest at 418,854; centre is tiny because S1 + 3·centre = 2·S2. |
 | [Four pairs](patterns/four-pairs.md) | The eight lines split into four pairs, four different pair-sums | 11 of 19 types are possible; 8 are blocked.  Smallest example of each found type is listed. |
-| [Target family, rows+cols = 3E²](patterns/target-family-3E2.md) | All six rows and columns equal 3E²; the diagonals are 3E² ± d | Nine primitive examples with E ≤ 50,000,000.  A primitive perfect square would have to live in this family, with d = 0. |
+| [Twin Trios (3+3+2)](patterns/twin-trios.md) | The eight lines split into groups of 3, 3 and 2, three different sums | Name by Zyphullen.  19 of 46 types possible.  Smallest at 714. |
+| [Double Quads](patterns/double-quads.md) | The eight lines split into two groups of four, each group equal, the two group-sums different | Name by Zyphullen.  Of 9 split types, 6 are blocked by algebra and 3 are possible; only type A06 has square examples so far. |
+| [Hollow Frame (5+3)](patterns/hollow-frame.md) | Five lines (2 rows, 2 columns, 1 diagonal) share one sum, the other three share another | Name by Zyphullen.  4 of 13 types possible.  Smallest at 418,854; centre is tiny because S1 + 3·centre = 2·S2. |
+| [Secret offset Match 6](patterns/secret-offset-match6.md) | Six lines (three rows, mid-column, both diagonals) equal S = 3e; the two side columns are S ± d.  The centre need not be a square. | Smallest 8-square primitive at LMS 472,323.  No 9-square (square centre) example is known. |
+| [Full House](patterns/full-house.md) | Six lines share one sum, the other two share a second sum (both diagonals in the six) | 54 primitive examples of any total in the catalogue used here; 3 of them have a square six-line sum.  Includes Zyphullen's formula grid F. |
 | [Match 7](patterns/match7.md) | Semi-magic (six rows and columns equal) plus one diagonal; the failing diagonal is identically 3e | Lucas type first appears at 21,609 = 147²; a rarer non-square-sum type starts much later. |
+| [Target family, rows+cols = 3E²](patterns/target-family-3E2.md) | All six rows and columns equal 3E²; the diagonals are 3E² ± d | Nine primitive examples with E ≤ 50,000,000.  A primitive perfect square would have to live in this family, with d = 0. |
 
 Every grid in those pages is re-checked by `scripts/verify_all.py`.
 
