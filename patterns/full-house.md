@@ -21,7 +21,7 @@ smallest Full House is listed at 33,702 even though its six-line sum
 All grids below are whole numbers, with roots in parentheses, and are
 re-checked by `scripts/verify_all.py`.
 
-## Formula grid F (by Zyphullen)
+## Formula grid F
 
 Parameters a, u, v₁, v₂.  The nine cells are
 
