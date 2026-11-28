@@ -106,6 +106,11 @@ The searchers in `scripts/` are optional C / C# / Python programs used
 to find or extend the lists.  This repository is a local working copy;
 it is not a published release.
 
+## Hourglass working-out
+
+A working-out log of the hourglass approach — still open — lives in
+[`working-out/`](working-out/README.md).
+
 ## Licence and credit
 
 Documentation is [CC BY 4.0](LICENSE); source code is [MIT](LICENSE).
